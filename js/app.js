@@ -206,13 +206,11 @@ document.addEventListener('DOMContentLoaded', function() {
                 });
             }
 
-            // Animación inicial
             animateHeroElements();
         }
 
         setupHeroAnimations();
 
-        // 6. Barras de progreso (mantenido igual)
         document.querySelectorAll('.progress-fill').forEach(progressBar => {
             const targetProgress = progressBar.dataset.progress || 100;
             const card = progressBar.closest('.engineering-card');
@@ -235,7 +233,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // 7. Menú móvil (mantenido igual)
+
     const menuToggle = document.querySelector('.menu-toggle');
     if (menuToggle) {
         menuToggle.addEventListener('click', function() {
@@ -244,14 +242,14 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // 8. Recargar animaciones al redimensionar (mantenido igual)
+  
     window.addEventListener('resize', function() {
         if (typeof AOS !== 'undefined') AOS.refresh();
         if (typeof ScrollTrigger !== 'undefined') ScrollTrigger.refresh();
     });
 });
 
-// 9. Scroll suave (mantenido igual)
+
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
         e.preventDefault();
